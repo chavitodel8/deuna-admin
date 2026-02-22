@@ -1,0 +1,15 @@
+# Dependencias (Netlify hace npm install al desplegar)
+node_modules/
+
+# Claves y variables de entorno (no subir a GitHub)
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+
+# Logs y cache
+.DS_Store
+*.log
+.vite/

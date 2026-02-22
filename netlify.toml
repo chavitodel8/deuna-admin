@@ -1,0 +1,13 @@
+# De-Una · Panel admin — despliegue en Netlify
+# https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  command   = "npm ci && npm run build"
+  publish   = "dist"
+  base      = "."
+
+# SPA: todas las rutas sirven index.html para que React Router funcione
+[[redirects]]
+  from    = "/*"
+  to      = "/index.html"
+  status  = 200
